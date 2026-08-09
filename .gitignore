@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
