@@ -60,6 +60,17 @@ python checksum_verifier.py path/to/file.exe EXPECTED_SHA256_HASH
 
 The script calculates the file's SHA-256 hash and compares it with the expected value.
 
+## Example Output
+
+The tool calculates a file's SHA-256 hash and retrieves existing VirusTotal analysis statistics.
+
+![VirusTotal hash lookup result](<img width="1550" height="295" alt="virustotal-resul" src="https://github.com/user-attachments/assets/abdda84f-1790-4ba6-b1e5-88f3106c4eda" />
+)
+
+## Security Note
+
+Do not store API keys directly in source code or commit them to GitHub.
+
 ### VirusTotal Hash Lookup
 
 Set your VirusTotal API key as an environment variable.
